@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savory Bites | Authentic Italian Cuisine</title>
+  
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">Savory<span>Bites</span></a>
+        
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+   <!-- Hero Section for Menu Page -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Our Culinary Masterpieces</h1>
+        <p>Explore authentic Italian flavors crafted with seasonal ingredients and generations of tradition</p>
+        <a href="#starters" class="btn btn-menu">Begin Your Journey</a>
+    </div>
+</section>
+
+
+
+    <div class="menu-container">
+        <h1 class="menu-title">Our Delicious Menu</h1>
+        
+        <div class="category-tabs">
+            <button class="tab-btn active" data-category="starters">Starters</button>
+            <button class="tab-btn" data-category="mains">Mains</button>
+            <button class="tab-btn" data-category="desserts">Desserts</button>
+            <button class="tab-btn" data-category="drinks">Drinks</button>
+        </div>
+        
+        <div class="slider-container">
+            <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+            
+            <div class="menu-slider">
+                <!-- Cards will be inserted here by JavaScript -->
+            </div>
+            
+            <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+    <div class="menu-container">
+        <div class="menu-header">
+            <h1 class="menu-title">Gourmet Delights</h1>
+            <a href="#" class="download-btn" id="downloadPdf">
+                <i class="fas fa-file-pdf"></i>
+                Download Menu
+            </a>
+        </div>
+        
+        <div class="category-tabs">
+            <button class="tab-btn active" data-category="starters">Starters</button>
+            <button class="tab-btn" data-category="mains">Mains</button>
+            <button class="tab-btn" data-category="desserts">Desserts</button>
+            <button class="tab-btn" data-category="drinks">Drinks</button>
+        </div>
+        
+        <div class="slider-container">
+            <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+            
+            <div class="menu-slider" id="menuSlider">
+                <!-- Cards will be inserted here by JavaScript -->
+            </div>
+            
+            <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+
+    <br>
+    <br>
+    <br>
+    <br>
+    <!-- Footer Section -->
+<footer class="footer-section">
+    <div class="footer-wave">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" opacity=".25" fill="currentColor"></path>
+            <path d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z" opacity=".5" fill="currentColor"></path>
+            <path d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z" fill="currentColor"></path>
+        </svg>
+    </div>
+
+    <div class="footer-container">
+        <!-- Footer Columns -->
+        <div class="footer-column">
+            <h3 class="footer-logo">Savory<span>Bites</span></h3>
+            <p class="footer-about">Experience authentic Italian cuisine crafted with passion and the finest ingredients since 1998.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-tripadvisor"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-column">
+            <h4 class="footer-heading">Quick Links</h4>
+            <ul class="footer-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Our Menu</a></li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4 class="footer-heading">Contact Info</h4>
+            <ul class="contact-info">
+                <li><i class="fas fa-map-marker-alt"></i> 123 Gourmet Street, Foodville</li>
+                <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                <li><i class="fas fa-envelope"></i> info@savorybites.com</li>
+                <li><i class="fas fa-clock"></i> Open: 11:30 AM - 10:30 PM</li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4 class="footer-heading">Newsletter</h4>
+            <p class="newsletter-text">Subscribe for exclusive offers and updates</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2023 Savory Bites. All Rights Reserved.</p>
+        <div class="legal-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+        </div>
+    </div>
+</footer>
+<script src="script.js"></script>
+
+
+
+     <!-- JavaScript for Mobile Menu -->
+     <script>
+        document.querySelector('.hamburger').addEventListener('click', function() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.querySelector('.nav-links').classList.remove('active');
+            });
+        });
+
+        // Change navbar background on scroll
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.background = 'rgba(29, 53, 87, 0.95)';
+                navbar.style.boxShadow = '0 4px 15px rgba(0,0,0,0.1)';
+            } else {
+                navbar.style.background = 'var(--dark)';
+                navbar.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+            }
+        });
+        document.addEventListener('DOMContentLoaded', function() {
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabPanes = document.querySelectorAll('.tab-pane');
+    const tabIndicator = document.querySelector('.tab-indicator');
+    
+    // Set initial indicator position
+    const activeBtn = document.querySelector('.tab-btn.active');
+    setIndicator(activeBtn);
+    
+    tabBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            // Remove active class from all buttons and panes
+            tabBtns.forEach(b => b.classList.remove('active'));
+            tabPanes.forEach(p => p.classList.remove('active'));
+            
+            // Add active class to clicked button
+            this.classList.add('active');
+            
+            // Show corresponding tab pane
+            const tabId = this.getAttribute('data-tab');
+            document.getElementById(tabId).classList.add('active');
+            
+            // Move indicator
+            setIndicator(this);
+        });
+    });
+    
+    function setIndicator(element) {
+        const left = element.offsetLeft;
+        const width = element.offsetWidth;
+        tabIndicator.style.left = `${left}px`;
+        tabIndicator.style.width = `${width}px`;
+    }
+    
+    // Animate cards when tab becomes visible
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const cards = entry.target.querySelectorAll('.menu-card');
+                cards.forEach((card, index) => {
+                    card.style.animationDelay = `${index * 0.1}s`;
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                });
+            }
+        });
+    }, { threshold: 0.1 });
+    
+    tabPanes.forEach(pane => {
+        pane.querySelectorAll('.menu-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'all 0.5s ease';
+        });
+        observer.observe(pane);
+    });
+});
+document.addEventListener('DOMContentLoaded', function() {
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabPanes = document.querySelectorAll('.tab-pane');
+    const tabIndicator = document.querySelector('.tab-indicator');
+    
+    // Set initial indicator position
+    const activeBtn = document.querySelector('.tab-btn.active');
+    setIndicator(activeBtn);
+    
+    tabBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            // Remove active class from all buttons and panes
+            tabBtns.forEach(b => b.classList.remove('active'));
+            tabPanes.forEach(p => p.classList.remove('active'));
+            
+            // Add active class to clicked button
+            this.classList.add('active');
+            
+            // Show corresponding tab pane
+            const tabId = this.getAttribute('data-tab');
+            document.getElementById(tabId).classList.add('active');
+            
+            // Move indicator
+            setIndicator(this);
+            
+            // Animate cards in the new tab
+            animateCardsInTab(tabId);
+        });
+    });
+    
+    function setIndicator(element) {
+        const left = element.offsetLeft;
+        const width = element.offsetWidth;
+        tabIndicator.style.left = `${left}px`;
+        tabIndicator.style.width = `${width}px`;
+    }
+    
+    function animateCardsInTab(tabId) {
+        const cards = document.querySelectorAll(`#${tabId} .menu-card`);
+        cards.forEach((card, index) => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.animationDelay = `${index * 0.1}s`;
+            setTimeout(() => {
+                card.style.opacity = '1';
+                card.style.transform = 'translateY(0)';
+            }, 50);
+        });
+    }
+    
+    // Animate initial cards
+    animateCardsInTab('starters');
+});
+// script.js
+document.addEventListener('DOMContentLoaded', function() {
+    // Menu Data with 10 items per category
+    const menuItems = {
+        starters: [
+            {
+                id: 1,
+                name: "Bruschetta",
+                description: "Toasted bread topped with tomatoes, garlic, and fresh basil",
+                price: 8.99,
+                image: "https://images.unsplash.com/photo-1572695157366-5e585ab2b69f"
+            },
+            {
+                id: 2,
+                name: "Calamari",
+                description: "Crispy fried squid served with lemon aioli",
+                price: 12.99,
+                image: "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b"
+            },
+            {
+                id: 3,
+                name: "Stuffed Mushrooms",
+                description: "Mushroom caps filled with herbed cream cheese",
+                price: 9.99,
+                image: "https://images.unsplash.com/photo-1518977676601-b53f82aba655"
+            },
+            {
+                id: 4,
+                name: "Spinach Artichoke Dip",
+                description: "Creamy dip with spinach, artichokes, and melted cheese",
+                price: 10.99,
+                image: "https://images.unsplash.com/photo-1540713434306-58505cf1b6fc"
+            },
+            {
+                id: 5,
+                name: "Garlic Shrimp",
+                description: "Sautéed shrimp in garlic butter sauce",
+                price: 14.99,
+                image: "https://images.unsplash.com/photo-1568031813264-d394c5d474b9"
+            },
+            {
+                id: 6,
+                name: "Caprese Salad",
+                description: "Fresh mozzarella, tomatoes, and basil drizzled with balsamic",
+                price: 11.99,
+                image: "https://images.unsplash.com/photo-1559847844-5315695dadae"
+            },
+            {
+                id: 7,
+                name: "Chicken Wings",
+                description: "Crispy wings with your choice of sauce",
+                price: 13.99,
+                image: "https://images.unsplash.com/photo-1567620832903-9fc6debc209f"
+            },
+            {
+                id: 8,
+                name: "Spring Rolls",
+                description: "Crispy vegetable spring rolls with sweet chili sauce",
+                price: 8.99,
+                image: "https://images.unsplash.com/photo-1585032226651-759b368d7246"
+            },
+            {
+                id: 9,
+                name: "Bacon Wrapped Dates",
+                description: "Sweet dates stuffed with goat cheese and wrapped in bacon",
+                price: 12.99,
+                image: "https://images.unsplash.com/photo-1601312378429-01960be6ee0e"
+            },
+            {
+                id: 10,
+                name: "Cheese Board",
+                description: "Selection of artisanal cheeses with crackers and fruit",
+                price: 16.99,
+                image: "https://images.unsplash.com/photo-1514944288352-fffac99f0bdf"
+            }
+        ],
+        mains: [
+            {
+                id: 11,
+                name: "Filet Mignon",
+                description: "8oz tender beef filet with roasted vegetables and red wine reduction",
+                price: 32.99,
+                image: "https://images.unsplash.com/photo-1603360946369-dc9bb6258143"
+            },
+            {
+                id: 12,
+                name: "Grilled Salmon",
+                description: "Atlantic salmon with lemon butter sauce and asparagus",
+                price: 26.99,
+                image: "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2"
+            },
+            {
+                id: 13,
+                name: "Mushroom Risotto",
+                description: "Creamy arborio rice with wild mushrooms and parmesan",
+                price: 18.99,
+                image: "https://images.unsplash.com/photo-1633945274417-ab6e8c8f54a1"
+            },
+            {
+                id: 14,
+                name: "Chicken Parmesan",
+                description: "Breaded chicken topped with marinara and mozzarella, served with pasta",
+                price: 22.99,
+                image: "https://images.unsplash.com/photo-1562967914-608f82629710"
+            },
+            {
+                id: 15,
+                name: "Beef Burger",
+                description: "Angus beef patty with cheddar, bacon, and secret sauce",
+                price: 16.99,
+                image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd"
+            },
+            {
+                id: 16,
+                name: "Vegetable Lasagna",
+                description: "Layers of pasta, roasted vegetables, and three cheeses",
+                price: 19.99,
+                image: "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9"
+            },
+            {
+                id: 17,
+                name: "Lamb Chops",
+                description: "Herb-marinated lamb chops with mint jelly and potato gratin",
+                price: 28.99,
+                image: "https://images.unsplash.com/photo-1604977046802-80c381a8c83c"
+            },
+            {
+                id: 18,
+                name: "Fish Tacos",
+                description: "Beer-battered cod with slaw and chipotle mayo in corn tortillas",
+                price: 17.99,
+                image: "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b"
+            },
+            {
+                id: 19,
+                name: "BBQ Ribs",
+                description: "Fall-off-the-bone pork ribs with house BBQ sauce",
+                price: 24.99,
+                image: "https://images.unsplash.com/photo-1544025162-d76694265947"
+            },
+            {
+                id: 20,
+                name: "Pesto Pasta",
+                description: "Fettuccine with homemade basil pesto and pine nuts",
+                price: 16.99,
+                image: "https://images.unsplash.com/photo-1473093295043-cdd812d0e601"
+            }
+        ],
+        desserts: [
+            {
+                id: 21,
+                name: "Chocolate Lava Cake",
+                description: "Warm chocolate cake with molten center, served with vanilla ice cream",
+                price: 9.99,
+                image: "https://images.unsplash.com/photo-1564355808539-22fda35bed7e"
+            },
+            {
+                id: 22,
+                name: "Crème Brûlée",
+                description: "Classic vanilla custard with caramelized sugar top",
+                price: 8.99,
+                image: "https://images.unsplash.com/photo-1551218808-94e220e084d2"
+            },
+            {
+                id: 23,
+                name: "Tiramisu",
+                description: "Coffee-flavored Italian dessert with mascarpone cream",
+                price: 10.99,
+                image: "https://images.unsplash.com/photo-1533134242443-d4fd215305ad"
+            },
+            {
+                id: 24,
+                name: "Cheesecake",
+                description: "New York style with berry compote",
+                price: 8.99,
+                image: "https://images.unsplash.com/photo-1571115177098-24ec42ed204d"
+            },
+            {
+                id: 25,
+                name: "Apple Pie",
+                description: "Flaky crust with cinnamon apples and vanilla sauce",
+                price: 7.99,
+                image: "https://images.unsplash.com/photo-1562007908-859b4ba9a1a2"
+            },
+            {
+                id: 26,
+                name: "Strawberry Shortcake",
+                description: "Layers of biscuit, whipped cream, and fresh strawberries",
+                price: 8.99,
+                image: "https://images.unsplash.com/photo-1606313564200-e75d5e30476c"
+            },
+            {
+                id: 27,
+                name: "Chocolate Mousse",
+                description: "Silky dark chocolate mousse with raspberry coulis",
+                price: 7.99,
+                image: "https://images.unsplash.com/photo-1571115177098-24ec42ed204d"
+            },
+            {
+                id: 28,
+                name: "Banana Split",
+                description: "Three scoops of ice cream with bananas and toppings",
+                price: 10.99,
+                image: "https://images.unsplash.com/photo-1577234286642-fc512a5f8f11"
+            },
+            {
+                id: 29,
+                name: "Macarons",
+                description: "Assorted French macarons (6 pieces)",
+                price: 12.99,
+                image: "https://images.unsplash.com/photo-1558326567-98ae2405596b"
+            },
+            {
+                id: 30,
+                name: "Bread Pudding",
+                description: "Warm bread pudding with whiskey sauce",
+                price: 7.99,
+                image: "https://images.unsplash.com/photo-1601050690597-df0568f70950"
+            }
+        ],
+        drinks: [
+            {
+                id: 31,
+                name: "Signature Cocktail",
+                description: "Our house special with premium gin, elderflower, and cucumber",
+                price: 12.99,
+                image: "https://images.unsplash.com/photo-1551024709-8f23befc6f87"
+            },
+            {
+                id: 32,
+                name: "Classic Mojito",
+                description: "White rum, mint, lime, and soda",
+                price: 11.99,
+                image: "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b"
+            },
+            {
+                id: 33,
+                name: "Wine Selection",
+                description: "Glass of our featured red or white wine",
+                price: 9.99,
+                image: "https://images.unsplash.com/photo-1551024506-0bccd828d307"
+            },
+            {
+                id: 34,
+                name: "Craft Beer",
+                description: "Local IPA, Lager, or Stout",
+                price: 7.99,
+                image: "https://images.unsplash.com/photo-1572116469696-31de0f17cc34"
+            },
+            {
+                id: 35,
+                name: "Margarita",
+                description: "Tequila, triple sec, and lime on the rocks",
+                price: 10.99,
+                image: "https://images.unsplash.com/photo-1536935338788-846bb9981813"
+            },
+            {
+                id: 36,
+                name: "Iced Tea",
+                description: "Fresh brewed with lemon or peach flavor",
+                price: 4.99,
+                image: "https://images.unsplash.com/photo-1560343090-f0409e92791a"
+            },
+            {
+                id: 37,
+                name: "Fresh Lemonade",
+                description: "Homemade with mint and seasonal berries",
+                price: 5.99,
+                image: "https://images.unsplash.com/photo-1508255131607-e5c084e803b9"
+            },
+            {
+                id: 38,
+                name: "Espresso Martini",
+                description: "Vodka, coffee liqueur, and fresh espresso",
+                price: 13.99,
+                image: "https://images.unsplash.com/photo-1596803244618-8dbee441d70b"
+            },
+            {
+                id: 39,
+                name: "Virgin Mojito",
+                description: "All the freshness without the alcohol",
+                price: 6.99,
+                image: "https://images.unsplash.com/photo-1601050690597-df0568f70950"
+            },
+            {
+                id: 40,
+                name: "Hot Chocolate",
+                description: "Rich Belgian chocolate with whipped cream",
+                price: 5.99,
+                image: "https://images.unsplash.com/photo-1572490122747-3968b75cc699"
+            }
+        ]
+    };
+
+    // DOM Elements
+    const menuSlider = document.querySelector('.menu-slider');
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    const prevBtn = document.querySelector('.prev-btn');
+    const nextBtn = document.querySelector('.next-btn');
+
+    // Function to create food card
+    function createFoodCard(item, category) {
+        return `
+            <div class="food-card">
+                <span class="food-category">${category.charAt(0).toUpperCase() + category.slice(1)}</span>
+                <img src="${item.image}" alt="${item.name}" class="food-img">
+                <div class="food-content">
+                    <h3 class="food-title">${item.name}</h3>
+                    <p class="food-desc">${item.description}</p>
+                    <div class="food-price">
+                        $${item.price.toFixed(2)}
+                        <button class="add-to-cart" data-id="${item.id}">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        `;
+    }
+
+    // Function to load menu items
+    function loadMenuItems(category) {
+        menuSlider.innerHTML = '';
+        menuItems[category].forEach(item => {
+            menuSlider.innerHTML += createFoodCard(item, category);
+        });
+        
+        // Add event listeners to new cart buttons
+        document.querySelectorAll('.add-to-cart').forEach(button => {
+            button.addEventListener('click', addToCart);
+        });
+    }
+
+    // Cart functionality
+    let cart = [];
+    
+    function addToCart(e) {
+        const itemId = parseInt(e.currentTarget.dataset.id);
+        let item;
+        
+        // Find item in all categories
+        for (const category in menuItems) {
+            item = menuItems[category].find(i => i.id === itemId);
+            if (item) break;
+        }
+        
+        if (item) {
+            cart.push(item);
+            updateCartCount();
+            showAddedToCart(item.name);
+        }
+    }
+    
+    function updateCartCount() {
+        // You can implement this if you have a cart icon with count
+        const cartCount = document.querySelector('.cart-count');
+        if (cartCount) {
+            cartCount.textContent = cart.length;
+        }
+    }
+    
+    function showAddedToCart(itemName) {
+        const notification = document.createElement('div');
+        notification.className = 'cart-notification';
+        notification.innerHTML = `
+            <span>${itemName} added to cart!</span>
+        `;
+        document.body.appendChild(notification);
+        
+        setTimeout(() => {
+            notification.classList.add('show');
+        }, 10);
+        
+        setTimeout(() => {
+            notification.classList.remove('show');
+            setTimeout(() => {
+                document.body.removeChild(notification);
+            }, 300);
+        }, 2000);
+    }
+
+    // Tab switching
+    tabButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            // Remove active class from all buttons
+            tabButtons.forEach(btn => btn.classList.remove('active'));
+            // Add active class to clicked button
+            button.classList.add('active');
+            // Load the corresponding menu items
+            const category = button.dataset.category;
+            loadMenuItems(category);
+        });
+    });
+
+    // Slider navigation
+    prevBtn.addEventListener('click', () => {
+        menuSlider.scrollBy({
+            left: -300,
+            behavior: 'smooth'
+        });
+    });
+
+    nextBtn.addEventListener('click', () => {
+        menuSlider.scrollBy({
+            left: 300,
+            behavior: 'smooth'
+        });
+    });
+
+    // Initialize with starters
+    loadMenuItems('starters');
+});
+document.addEventListener('DOMContentLoaded', function() {
+            // Menu Data with 10 items per category
+            const menuItems = {
+                starters: [
+                    {
+                        id: 1,
+                        name: "Truffle Bruschetta",
+                        description: "Artisan bread with black truffle, heirloom tomatoes, and aged balsamic",
+                        price: 12.99,
+                        image: "https://images.unsplash.com/photo-1572695157366-5e585ab2b69f"
+                    },
+                    {
+                id: 2,
+                name: "Calamari",
+                description: "Crispy fried squid served with lemon aioli",
+                price: 12.99,
+                image: "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b"
+            },
+            {
+                id: 3,
+                name: "Stuffed Mushrooms",
+                description: "Mushroom caps filled with herbed cream cheese",
+                price: 9.99,
+                image: "https://images.unsplash.com/photo-1518977676601-b53f82aba655"
+            },
+            {
+                id: 4,
+                name: "Spinach Artichoke Dip",
+                description: "Creamy dip with spinach, artichokes, and melted cheese",
+                price: 10.99,
+                image: "https://images.unsplash.com/photo-1540713434306-58505cf1b6fc"
+            },
+            {
+                id: 5,
+                name: "Garlic Shrimp",
+                description: "Sautéed shrimp in garlic butter sauce",
+                price: 14.99,
+                image: "https://images.unsplash.com/photo-1568031813264-d394c5d474b9"
+            },
+            {
+                id: 6,
+                name: "Caprese Salad",
+                description: "Fresh mozzarella, tomatoes, and basil drizzled with balsamic",
+                price: 11.99,
+                image: "https://images.unsplash.com/photo-1559847844-5315695dadae"
+            },
+            {
+                id: 7,
+                name: "Chicken Wings",
+                description: "Crispy wings with your choice of sauce",
+                price: 13.99,
+                image: "https://images.unsplash.com/photo-1567620832903-9fc6debc209f"
+            },
+            {
+                id: 8,
+                name: "Spring Rolls",
+                description: "Crispy vegetable spring rolls with sweet chili sauce",
+                price: 8.99,
+                image: "https://images.unsplash.com/photo-1585032226651-759b368d7246"
+            },
+            {
+                id: 9,
+                name: "Bacon Wrapped Dates",
+                description: "Sweet dates stuffed with goat cheese and wrapped in bacon",
+                price: 12.99,
+                image: "https://images.unsplash.com/photo-1601312378429-01960be6ee0e"
+            },
+            {
+                id: 10,
+                name: "Cheese Board",
+                description: "Selection of artisanal cheeses with crackers and fruit",
+                price: 16.99,
+                image: "https://images.unsplash.com/photo-1514944288352-fffac99f0bdf"
+            }
+                    // ... (include all 10 starter items from previous code)
+                ],
+                mains: [
+                    {
+                        id: 11,
+                        name: "Wagyu Filet Mignon",
+                        description: "8oz A5 Wagyu with truffle mashed potatoes and seasonal vegetables",
+                        price: 89.99,
+                        image: "https://images.unsplash.com/photo-1603360946369-dc9bb6258143"
+                    },
+                    {
+                id: 12,
+                name: "Grilled Salmon",
+                description: "Atlantic salmon with lemon butter sauce and asparagus",
+                price: 26.99,
+                image: "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2"
+            },
+            {
+                id: 13,
+                name: "Mushroom Risotto",
+                description: "Creamy arborio rice with wild mushrooms and parmesan",
+                price: 18.99,
+                image: "https://images.unsplash.com/photo-1633945274417-ab6e8c8f54a1"
+            },
+            {
+                id: 14,
+                name: "Chicken Parmesan",
+                description: "Breaded chicken topped with marinara and mozzarella, served with pasta",
+                price: 22.99,
+                image: "https://images.unsplash.com/photo-1562967914-608f82629710"
+            },
+            {
+                id: 15,
+                name: "Beef Burger",
+                description: "Angus beef patty with cheddar, bacon, and secret sauce",
+                price: 16.99,
+                image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd"
+            },
+            {
+                id: 16,
+                name: "Vegetable Lasagna",
+                description: "Layers of pasta, roasted vegetables, and three cheeses",
+                price: 19.99,
+                image: "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9"
+            },
+            {
+                id: 17,
+                name: "Lamb Chops",
+                description: "Herb-marinated lamb chops with mint jelly and potato gratin",
+                price: 28.99,
+                image: "https://images.unsplash.com/photo-1604977046802-80c381a8c83c"
+            },
+            {
+                id: 18,
+                name: "Fish Tacos",
+                description: "Beer-battered cod with slaw and chipotle mayo in corn tortillas",
+                price: 17.99,
+                image: "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b"
+            },
+            {
+                id: 19,
+                name: "BBQ Ribs",
+                description: "Fall-off-the-bone pork ribs with house BBQ sauce",
+                price: 24.99,
+                image: "https://images.unsplash.com/photo-1544025162-d76694265947"
+            },
+            {
+                id: 20,
+                name: "Pesto Pasta",
+                description: "Fettuccine with homemade basil pesto and pine nuts",
+                price: 16.99,
+                image: "https://images.unsplash.com/photo-1473093295043-cdd812d0e601"
+            }
+                    // ... (include all 10 main items from previous code)
+                ],
+                desserts: [
+                    {
+                        id: 21,
+                        name: "Gold Leaf Chocolate Soufflé",
+                        description: "Warm chocolate soufflé with edible gold leaf and vanilla bean ice cream",
+                        price: 18.99,
+                        image: "https://images.unsplash.com/photo-1564355808539-22fda35bed7e"
+                    },
+                    {
+                id: 22,
+                name: "Crème Brûlée",
+                description: "Classic vanilla custard with caramelized sugar top",
+                price: 8.99,
+                image: "https://images.unsplash.com/photo-1551218808-94e220e084d2"
+            },
+            {
+                id: 23,
+                name: "Tiramisu",
+                description: "Coffee-flavored Italian dessert with mascarpone cream",
+                price: 10.99,
+                image: "https://images.unsplash.com/photo-1533134242443-d4fd215305ad"
+            },
+            {
+                id: 24,
+                name: "Cheesecake",
+                description: "New York style with berry compote",
+                price: 8.99,
+                image: "https://images.unsplash.com/photo-1571115177098-24ec42ed204d"
+            },
+            {
+                id: 25,
+                name: "Apple Pie",
+                description: "Flaky crust with cinnamon apples and vanilla sauce",
+                price: 7.99,
+                image: "https://images.unsplash.com/photo-1562007908-859b4ba9a1a2"
+            },
+            {
+                id: 26,
+                name: "Strawberry Shortcake",
+                description: "Layers of biscuit, whipped cream, and fresh strawberries",
+                price: 8.99,
+                image: "https://images.unsplash.com/photo-1606313564200-e75d5e30476c"
+            },
+            {
+                id: 27,
+                name: "Chocolate Mousse",
+                description: "Silky dark chocolate mousse with raspberry coulis",
+                price: 7.99,
+                image: "https://images.unsplash.com/photo-1571115177098-24ec42ed204d"
+            },
+            {
+                id: 28,
+                name: "Banana Split",
+                description: "Three scoops of ice cream with bananas and toppings",
+                price: 10.99,
+                image: "https://images.unsplash.com/photo-1577234286642-fc512a5f8f11"
+            },
+            {
+                id: 29,
+                name: "Macarons",
+                description: "Assorted French macarons (6 pieces)",
+                price: 12.99,
+                image: "https://images.unsplash.com/photo-1558326567-98ae2405596b"
+            },
+            {
+                id: 30,
+                name: "Bread Pudding",
+                description: "Warm bread pudding with whiskey sauce",
+                price: 7.99,
+                image: "https://images.unsplash.com/photo-1601050690597-df0568f70950"
+            }
+                    // ... (include all 10 dessert items from previous code)
+                ],
+                drinks: [
+                    {
+                        id: 31,
+                        name: "Vintage Champagne",
+                        description: "Dom Pérignon 2012, served chilled with fresh berries",
+                        price: 299.99,
+                        image: "https://images.unsplash.com/photo-1551024506-0bccd828d307"
+                    },
+                    {
+                id: 32,
+                name: "Classic Mojito",
+                description: "White rum, mint, lime, and soda",
+                price: 11.99,
+                image: "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b"
+            },
+            {
+                id: 33,
+                name: "Wine Selection",
+                description: "Glass of our featured red or white wine",
+                price: 9.99,
+                image: "https://images.unsplash.com/photo-1551024506-0bccd828d307"
+            },
+            {
+                id: 34,
+                name: "Craft Beer",
+                description: "Local IPA, Lager, or Stout",
+                price: 7.99,
+                image: "https://images.unsplash.com/photo-1572116469696-31de0f17cc34"
+            },
+            {
+                id: 35,
+                name: "Margarita",
+                description: "Tequila, triple sec, and lime on the rocks",
+                price: 10.99,
+                image: "https://images.unsplash.com/photo-1536935338788-846bb9981813"
+            },
+            {
+                id: 36,
+                name: "Iced Tea",
+                description: "Fresh brewed with lemon or peach flavor",
+                price: 4.99,
+                image: "https://images.unsplash.com/photo-1560343090-f0409e92791a"
+            },
+            {
+                id: 37,
+                name: "Fresh Lemonade",
+                description: "Homemade with mint and seasonal berries",
+                price: 5.99,
+                image: "https://images.unsplash.com/photo-1508255131607-e5c084e803b9"
+            },
+            {
+                id: 38,
+                name: "Espresso Martini",
+                description: "Vodka, coffee liqueur, and fresh espresso",
+                price: 13.99,
+                image: "https://images.unsplash.com/photo-1596803244618-8dbee441d70b"
+            },
+            {
+                id: 39,
+                name: "Virgin Mojito",
+                description: "All the freshness without the alcohol",
+                price: 6.99,
+                image: "https://images.unsplash.com/photo-1601050690597-df0568f70950"
+            },
+            {
+                id: 40,
+                name: "Hot Chocolate",
+                description: "Rich Belgian chocolate with whipped cream",
+                price: 5.99,
+                image: "https://images.unsplash.com/photo-1572490122747-3968b75cc699"
+            }
+                    // ... (include all 10 drink items from previous code)
+                ]
+            };
+
+            // DOM Elements
+            const menuSlider = document.getElementById('menuSlider');
+            const tabButtons = document.querySelectorAll('.tab-btn');
+            const prevBtn = document.querySelector('.prev-btn');
+            const nextBtn = document.querySelector('.next-btn');
+            const downloadBtn = document.getElementById('downloadPdf');
+
+            // Function to create food card
+            function createFoodCard(item, category) {
+                return `
+                    <div class="food-card">
+                        <div class="food-img-container">
+                            <img src="${item.image}" alt="${item.name}" class="food-img">
+                            <span class="food-category">${category.charAt(0).toUpperCase() + category.slice(1)}</span>
+                        </div>
+                        <div class="food-content">
+                            <h3 class="food-title">${item.name}</h3>
+                            <p class="food-desc">${item.description}</p>
+                            <div class="food-price">
+                                <span class="price">$${item.price.toFixed(2)}</span>
+                                <button class="add-to-cart" data-id="${item.id}">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+
+            // Function to load menu items
+            function loadMenuItems(category) {
+                menuSlider.innerHTML = '';
+                menuItems[category].forEach(item => {
+                    menuSlider.innerHTML += createFoodCard(item, category);
+                });
+                
+                // Add event listeners to new cart buttons
+                document.querySelectorAll('.add-to-cart').forEach(button => {
+                    button.addEventListener('click', addToCart);
+                });
+            }
+
+            // Cart functionality
+            let cart = [];
+            
+            function addToCart(e) {
+                const itemId = parseInt(e.currentTarget.dataset.id);
+                let item;
+                
+                // Find item in all categories
+                for (const category in menuItems) {
+                    item = menuItems[category].find(i => i.id === itemId);
+                    if (item) break;
+                }
+                
+                if (item) {
+                    cart.push(item);
+                    showAddedToCart(item.name);
+                }
+            }
+            
+            function showAddedToCart(itemName) {
+                const notification = document.createElement('div');
+                notification.className = 'cart-notification';
+                notification.innerHTML = `
+                    <span>${itemName} added to cart!</span>
+                `;
+                document.body.appendChild(notification);
+                
+                setTimeout(() => {
+                    notification.classList.add('show');
+                }, 10);
+                
+                setTimeout(() => {
+                    notification.classList.remove('show');
+                    setTimeout(() => {
+                        document.body.removeChild(notification);
+                    }, 300);
+                }, 2000);
+            }
+
+            // PDF Download Functionality
+            downloadBtn.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // Create a temporary element to trigger download
+                const element = document.createElement('a');
+                element.setAttribute('href', 'path/to/your/menu.pdf');
+                element.setAttribute('download', 'gourmet-menu.pdf');
+                element.style.display = 'none';
+                document.body.appendChild(element);
+                element.click();
+                document.body.removeChild(element);
+                
+                // You would typically generate the PDF server-side
+                // For demo purposes, we're just showing a message
+                showAddedToCart("Menu PDF is downloading...");
+            });
+
+            // Tab switching
+            tabButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Remove active class from all buttons
+                    tabButtons.forEach(btn => btn.classList.remove('active'));
+                    // Add active class to clicked button
+                    button.classList.add('active');
+                    // Load the corresponding menu items
+                    const category = button.dataset.category;
+                    loadMenuItems(category);
+                });
+            });
+
+            // Slider navigation
+            prevBtn.addEventListener('click', () => {
+                menuSlider.scrollBy({
+                    left: -350,
+                    behavior: 'smooth'
+                });
+            });
+
+            nextBtn.addEventListener('click', () => {
+                menuSlider.scrollBy({
+                    left: 350,
+                    behavior: 'smooth'
+                });
+            });
+
+            // Initialize with starters
+            loadMenuItems('starters');
+        });
+
+
+
+
+
+        </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
